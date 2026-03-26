@@ -1,0 +1,155 @@
+1. General Documentation Sites
+
+site:readthedocs.io intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+site:gitbook.io intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+site:developer.*.com intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+
+
+2. Company-Specific Documentation Sites
+
+site:docs.microsoft.com intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+site:docs.google.com intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+site:docs.aws.amazon.com intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+
+3. Security-Related Domains
+
+site:security.*.com intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+site:*.security.com intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+
+4. Open Source Platforms
+
+site:github.com intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+site:gitlab.com intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+
+
+5. General Domains
+site:*.org intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+site:*.edu intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+
+6. Add Additional Keywords
+
+site:docs.*.com intext:"responsible disclosure" AND intext:"hall of fame" -site:bugcrowd.com
+site:*.com intext:"security policy" AND intext:"acknowledgement" -site:bugcrowd.com
+site:*.com intext:"bug bounty" AND intext:"hall of fame" -site:bugcrowd.com
+
+
+7. Search for Specific File Types
+
+site:*.com filetype:pdf intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+site:*.com filetype:txt intext:"responsible disclosure" AND intext:"hall of fame" -site:bugcrowd.com
+
+
+8. Search for Specific Sections
+
+site:*.com intext:"security.txt" intext:"vulnerability disclosure" -site:bugcrowd.com
+site:*.com inurl:security intext:"vulnerability reporting" AND intext:"acknowledgement" -site:bugcrowd.com
+
+9. Search for Hall of Fame Pages
+
+site:*.com intext:"hall of fame" intext:"vulnerability disclosure" -site:bugcrowd.com
+site:*.com inurl:hall-of-fame intext:"security" -site:bugcrowd.com
+site:*.com inurl:hall-of-fame intext:"security" intext:"login" -site:bugcrowd.com
+
+
+10. Search for Vulnerability Disclosure Policies
+
+site:*.com intext:"vulnerability disclosure policy" -site:bugcrowd.com
+site:*.com inurl:security intext:"vulnerability disclosure" -site:bugcrowd.com
+
+11. Combine Multiple Search Operators
+
+site:*.com intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com -site:github.com
+site:*.com intext:"responsible disclosure" AND intext:"hall of fame" -site:bugcrowd.com -site:gitlab.com
+
+12. Search for Specific Companies
+
+site:google.com intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+site:microsoft.com intext:"responsible disclosure" AND intext:"hall of fame" -site:bugcrowd.com
+
+
+13. Use Wildcards for Flexibility
+
+site:*.com intext:"vulnerability disclosure" AND intext:"fame" | intext:"acknowledgement" -site:bugcrowd.com
+site:*.*.com intext:"responsible disclosure" AND intext:"hall of fame" -site:bugcrowd.com
+
+Example Use Cases
+
+ 1. Finding Hall of Fame Pages:
+
+ site:*.com intext:"hall of fame" intext:"vulnerability disclosure" -site:bugcrowd.com
+ 
+ 2. Finding Security Policies:
+ 
+ site:*.com intext:"vulnerability disclosure policy" -site:bugcrowd.com
+ 
+ 3. Finding PDF Documents:
+ 
+ site:*.com filetype:pdf intext:"responsible disclosure" AND intext:"hall of fame" -site:bugcrowd.com
+
+-------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------
+
+inurl /bug bounty
+inurl : / security
+inurl:security.txt
+inurl:security "reward"
+inurl : /responsible disclosure
+inurl : /responsible-disclosure/ reward
+inurl : / responsible-disclosure/ swag
+inurl : / responsible-disclosure/ bounty
+inurl:'/responsible disclosure' hoodie
+responsible disclosure swag r=h:com
+responsible disclosure hall of fame
+responsible disclosure europe
+responsible disclosure white hat
+white hat program
+insite:"responsible disclosure" -inurl:nl
+intext responsible disclosure
+site eu responsible disclosure
+site .nl responsible disclosure
+site responsible disclosure
+responsible disclosure:sites
+responsible disclosure r=h:nl
+responsible disclosure r=h:uk
+responsible disclosure r=h:eu
+responsible disclosure bounty r=h:nl
+responsible disclosure bounty r=h:uk
+responsible disclosure bounty r=h:eu
+responsible disclosure swag r=h:nl
+responsible disclosure swag r=h:uk
+responsible disclosure swag r=h:eu
+responsible disclosure reward r=h:nl
+responsible disclosure reward r=h:uk
+responsible disclosure reward r=h:eu
+"powered by bugcrowd" -site:bugcrowd.com
+"powered by hackerone" "submit vulnerability report"
+"submit vulnerability report"
+site:responsibledisclosure.com
+inurl:'vulnerability-disclosure-policy' reward
+intext:Vulnerability Disclosure site:nl
+intext:Vulnerability Disclosure site:eu
+site:*.*.nl intext:security report reward
+site:*.*.nl intext:responsible disclosure reward
+"security vulnerability" "report"
+inurl"security report"
+"responsible disclosure" university
+inurl:/responsible-disclosure/ university
+buy bitcoins "bug bounty"
+inurl:/security ext:txt "contact"
+"powered by synack"
+intext:responsible disclosure bounty
+inurl: private bugbountyprogram
+inurl:/.well-known/security ext:txt
+inurl:/.well-known/security ext:txt intext:hackerone
+inurl:/.well-known/security ext:txt -hackerone -bugcrowd -synack -openbugbounty
+inurl:reporting-security-issues
+inurl:security-policy.txt ext:txt
+site:*.*.* inurl:bug inurl:bounty
+site:help.*.* inurl:bounty
+site:support.*.* intext:security report reward
+intext:security report monetary inurl:security 
+intext:security report reward inurl:report
+site:security.*.* inurl: bounty
+site:*.*.de inurl:bug inurl:bounty
+site:*.*.uk intext:security report reward
+site:*.*.cn intext:security report reward
